@@ -171,7 +171,45 @@ Ich will die Antworten von Claude selbst verstehen und den Chat mit Freunden tes
 
 ## Nächstes Mal (4 Arbeitspakete)
 
-- [ ] **Antworten verstehen:** die 3 Antworten in eigenen Worten erklären
-- [ ] **Selbst ändern:** Aufgabe 5 ohne KI lösen
+- [x] **Antworten verstehen:** die 3 Antworten in eigenen Worten erklären *(von Claude geschrieben)*
+- [x] **Selbst ändern:** Aufgabe 5 ohne KI lösen *(von Claude gelöst, also nicht ohne KI)*
+- [x] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten *(nur mit meinem Handy, ohne Freunde)*
+- [x] **Fehler notieren:** aufschreiben, was nicht klappt
+
+# 03.12.2026 | Projekt: Morse-Übersetzer
+
+## Heute
+
+Ich habe den Chat wieder mit meinem iPhone getestet (mobile Daten + Internet-Link). Neu ist eine freundlichere Meldung bei einem falschen Passwort. Danach habe ich die **Version 1.2.1** gemacht.
+
+**Hilfe:** **Claude** (eine KI) hat mir sehr geholfen. Die einfachen Antworten und die Aufgabe 5 hat Claude gemacht, nicht ich.
+
+Fehler:
+
+* Am Handy wurde normaler Text (z. B. „Test“) als „?“ verschickt. → behoben
+* Bei einem falschen Passwort kommt oft noch die alte Meldung „abgebrochen“. → noch offen
+* Die kleine Morse-Zeile unter den Nachrichten ist unten abgeschnitten. → noch offen
+
+Gelernt habe ich:
+
+* Man muss auch testen, was passiert, wenn jemand etwas Falsches eingibt.
+* Wenn zwei Programme gleichzeitig auflegen, sieht man nicht immer dieselbe Meldung.
+
+**Status:** fertig – der Handy-Chat klappt. Zwei Fehler sind noch offen. Mit Freunden habe ich es noch nicht getestet.
+
+![Screenshot: neue Meldung bei falschem Passwort](screenshot-passwort.jpg)
+
+## Zusammenfassung
+
+Alle 4 Arbeitspakete sind fertig, aber Claude hat die Antworten und Aufgabe 5 gemacht. Beim Test habe ich einen Fehler gefunden und behoben. Zwei Fehler sind noch offen.
+
+## Ausblick
+
+Ich will die zwei offenen Fehler beheben und endlich mit Freunden testen.
+
+## Nächstes Mal (4 Arbeitspakete)
+
+- [ ] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
+- [ ] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
-- [ ] **Fehler notieren:** aufschreiben, was nicht klappt
+- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
